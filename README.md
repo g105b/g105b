@@ -10,7 +10,7 @@ For PHP repositories, I started [PHP Actions], a set of GitHub Actions for PHP r
 
 Take a look at the projects I'm most excited about right now:
 
-1. https://github.com/phpgt/ - a set of minimalist tools that make up [PHP.GT/WebEngine](https://php.gt/webengine), an application development toolkit aimed at streamlining development and respecting web technologies.
+1. https://www.php.gt/ - a set of minimalist tools that make up [PHP.GT/WebEngine](https://php.gt/webengine), an application development toolkit aimed at streamlining development and respecting web technologies.
 2. https://www.authwave.com/ - a tool so you never have to build user authentication again.
 3. https://www.tendotvpn.com/ - automated VPN management for teams.
 4. https://github.com/g105b/api.horse/ - API testing tool.
